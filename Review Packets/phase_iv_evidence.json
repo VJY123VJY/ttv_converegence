@@ -1,0 +1,75 @@
+[
+  {
+    "event": "INITIALIZED",
+    "timestamp": "2026-06-22T10:00:00Z",
+    "details": "Execution framework ready for evidence logging"
+  },
+  {
+    "contract": {
+      "execution_id": "2f82607d-d1b3-4ff7-b860-38e84c770202",
+      "enforcement_token": "ef515b51-6b8f-4704-aafa-be9d9b5beb94",
+      "prompt": "A sweeping cinematic shot of a futuristic smart-farm at dawn",
+      "engine_preference": "indigenous"
+    },
+    "artifact": {
+      "type": "mp4",
+      "source": "bhiv_indigenous",
+      "url": "mock_generated_video.mp4",
+      "metadata": {
+        "shot_planning": "planned",
+        "camera_sequencing": "sequential",
+        "scene_continuity": "maintained",
+        "pacing": "standard",
+        "transitions": "smooth",
+        "deterministic_seed": 42
+      },
+      "subtitles": "mock_subtitles.srt",
+      "contract": {
+        "execution_id": "2f82607d-d1b3-4ff7-b860-38e84c770202",
+        "enforcement_token": "ef515b51-6b8f-4704-aafa-be9d9b5beb94",
+        "prompt": "A sweeping cinematic shot of a futuristic smart-farm at dawn",
+        "engine_preference": "indigenous"
+      }
+    },
+    "evaluation": {
+      "execution_id": "2f82607d-d1b3-4ff7-b860-38e84c770202",
+      "prompt_adherence": 0.95,
+      "cinematic_consistency": 0.92,
+      "temporal_stability": 0.88,
+      "artifact_quality": 0.9,
+      "generation_performance": "optimal",
+      "readiness_indicator": "Alpha"
+    }
+  },
+  {
+    "contract": {
+      "execution_id": "0346e9cf-aa72-411b-ace8-e5cfa4cde739",
+      "enforcement_token": "a60c70b6-8dff-43eb-af08-1e1d7c967ce4",
+      "prompt": "Time-lapse of crop growth with dynamic weather patterns",
+      "engine_preference": "external"
+    },
+    "artifact": {
+      "type": "mp4",
+      "source": "external_api",
+      "url": "mock_external_video.mp4",
+      "metadata": {
+        "quality": "high"
+      },
+      "contract": {
+        "execution_id": "0346e9cf-aa72-411b-ace8-e5cfa4cde739",
+        "enforcement_token": "a60c70b6-8dff-43eb-af08-1e1d7c967ce4",
+        "prompt": "Time-lapse of crop growth with dynamic weather patterns",
+        "engine_preference": "external"
+      }
+    },
+    "evaluation": {
+      "execution_id": "0346e9cf-aa72-411b-ace8-e5cfa4cde739",
+      "prompt_adherence": 0.95,
+      "cinematic_consistency": 0.92,
+      "temporal_stability": 0.88,
+      "artifact_quality": 0.9,
+      "generation_performance": "optimal",
+      "readiness_indicator": "Alpha"
+    }
+  }
+]
